@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find Your Dream Internship</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <input type="text" id="searchInput"
+            placeholder="Search internships...">
+
+            <select id="domainFilter">
+                <option value="all">All Domains</option>
+                <option value="Web Development">Web Development</option>
+                <option value="AI & ML">AI & ML</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+        </section>
+
+        <section id="internshipList" class="internship-list">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
